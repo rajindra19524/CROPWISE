@@ -1,0 +1,97 @@
+/* Background and Layout */
+.plant-checker__section {
+    background-color: #ffffff;
+    padding: 40px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Glass Panel */
+  .plant-checker__glass-box {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 40px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: black;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Heading */
+  .plant-checker__title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  /* File Upload Button */
+  .plant-checker__file-label {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #1e293b;
+    border-radius: 10px;
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border: 1px solid #334155;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .plant-checker__file-label:hover {
+    background: #334155;
+  }
+  
+  /* Submit Button */
+  .plant-checker__submit-btn {
+    background: #3b82f6;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    color: white;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .plant-checker__submit-btn:hover {
+    background: #2563eb;
+  }
+  
+  /* Error Text */
+  .plant-checker__error {
+    margin-top: 16px;
+    color: #f87171;
+  }
+  
+  /* Image Preview */
+  .plant-checker__preview {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    border: 2px solid #334155;
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+    margin-top: 20px;
+  }
+  
+  /* Result Display Box */
+  .plant-checker__result {
+    margin-top: 40px;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+  }
+  
+  .plant-checker__result h3 {
+    font-size: 1.8rem;
+    color: #22c55e;
+    margin-bottom: 20px;
+  }
+  
+  .plant-checker__result p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+  }
+  
